@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 164" role="img" aria-label="Illustrative Tribe preview">
+  <rect width="224" height="164" fill="#bfc9c4"/>
+  <rect x="17" width="190" height="164" fill="#f6f7f4"/>
+  <text x="31" y="25" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#405146">tribe.</text>
+  <path d="M31 37h162" stroke="#d8deda"/>
+  <text x="31" y="60" font-family="Arial,sans-serif" font-size="12" fill="#66786a">Today</text>
+  <rect x="31" y="72" width="162" height="30" rx="2" fill="#fff" stroke="#ced6cf"/>
+  <path d="m42 86 4 4 6-7" fill="none" stroke="#759580" stroke-width="2"/>
+  <text x="60" y="91" font-family="Arial,sans-serif" font-size="10" fill="#546658">Review daily goals</text>
+  <rect x="31" y="108" width="162" height="30" rx="2" fill="#fff" stroke="#ced6cf"/>
+  <circle cx="47" cy="123" r="5" fill="none" stroke="#a5b4a7"/>
+  <text x="60" y="127" font-family="Arial,sans-serif" font-size="10" fill="#67776a">Focus session</text>
+  <rect x="169" y="144" width="24" height="5" rx="2" fill="#d2dad3"/>
+  <text x="198" y="158" text-anchor="end" font-family="Arial,sans-serif" font-size="7" letter-spacing=".7" fill="#78877b">PREVIEW</text>
+</svg>
